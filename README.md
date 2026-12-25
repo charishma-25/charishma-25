@@ -1,59 +1,115 @@
-## Hi there 👋
-# Hi, I'm Charishma! 👋
+<div align="center">
 
-🎓 Information Technology Undergraduate at Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad.
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · charishma-25</sub></p>
+<h1>Charishma</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>IT undergraduate building AI/ML-powered systems, predictive analytics dashboards, and full-stack applications to solve real-world problems.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-I'm passionate about **Machine Learning, Artificial Intelligence, and Data Science**, and I enjoy building technology-driven solutions to real-world problems.
+<p><a href="https://github.com/charishma-25">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/235862682?v=4" width="180" alt="Charishma GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-### 💻 What I Do
-- 🤖 Explore Machine Learning, AI, and predictive analytics.
-- 📊 Build data-driven dashboards and intelligent systems.
-- 🧠 Work on algorithms, problem-solving, and programming.
-- 🚀 Develop projects that combine software engineering and AI/ML.
+<h2>What teams can evaluate quickly</h2>
 
-### 🛠️ Tech Stack
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · TypeScript · C++</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>119 contributions · 67 active days</p></td>
+</tr>
+</table>
 
-**Languages:** Java, Python, C, C++, JavaScript, SQL
+<p><sub>IT undergraduate building AI/ML-powered systems, predictive analytics dashboards, and full-stack applications to solve real-world problems.</sub></p>
 
-**AI/ML:** Machine Learning, YOLO, Data Preprocessing, Feature Engineering
+<h2>Proof at a glance</h2>
 
-**Web Development:** React.js, Node.js, Express.js, HTML, CSS
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>119</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-**Databases:** MySQL, MongoDB, Oracle
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=charishma-25"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=charishma-25&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235862682%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=charishma-25&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235862682%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Charishma GitHub proof metrics" />
+</picture></a>
+</p>
 
-**Tools:** Git, GitHub, Power BI, Streamlit
+<h2>Selected work</h2>
 
-### 🚀 Featured Projects
-- **Sahas – SIH:** Smart solution developed for Smart India Hackathon.
-- **ParkZenOne:** AI-powered smart parking detection and guidance system using YOLO11.
-- **Predictive AI Dashboard:** Data-driven predictive analytics and visualization.
-- **FixDesk:** Issue tracking and management application.
-- **MetroMate:** Smart metro-related application.
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=charishma-25&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235862682%3Fv%3D4&repos=charishma-25%2FSAHAS%2Ccharishma-25%2FPredictive-Healthcare-AI-Dashboard%2Ccharishma-25%2FParkZenOne%2Ccharishma-25%2FFixDesk&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=charishma-25&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235862682%3Fv%3D4&repos=charishma-25%2FSAHAS%2Ccharishma-25%2FPredictive-Healthcare-AI-Dashboard%2Ccharishma-25%2FParkZenOne%2Ccharishma-25%2FFixDesk&v=recruiter-projects-1&mode=dark" width="100%" alt="Charishma selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/sahasreddybilla07-spec/SAHAS">SAHAS</a></h3>
+<p>SIH</p>
+<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/sahasreddybilla07-spec/SAHAS">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-### 📊 GitHub Stats
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/charishma-25/Predictive-Healthcare-AI-Dashboard">Predictive-Healthcare-AI-Dashboard</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/charishma-25/ParkZenOne">ParkZenOne</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/charishma-25/FixDesk">FixDesk</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=charishma-25&show_icons=true&theme=github_dark)
+<h2>Technical toolkit</h2>
 
-### 📫 Connect With Me
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=charishma-25&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235862682%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=charishma-25&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235862682%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Charishma technology stack" />
+</picture>
+</p>
 
-- [GitHub](https://github.com/charishma-25)
-- [LinkedIn](www.linkedin.com/in/charishma-chithuluri-642083379)
-- [LeetCode](https://leetcode.com/u/charishmaa_ch/)
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>76% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>6% of public code</sub></td>
+<td width="20%" align="center"><strong>Cython</strong><br /><sub>3% of public code</sub></td>
+</tr>
+</table>
 
----
+<h2>Consistency signal</h2>
 
-⭐ *Always learning, building, and exploring new possibilities with technology.*
-<!--
-**charishma-25/charishma-25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=charishma-25&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235862682%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=charishma-25&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235862682%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Charishma contribution activity" />
+</picture>
+</p>
 
-Here are some ideas to get you started:
+<hr />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/charishma-25">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Charishma · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=charishma-25">GitSkins</a></sub></p>
